@@ -48,6 +48,15 @@ events:
   series: Summit Mountain Challenge
   urls:
   - https://www.breckenridgerecreation.com/races/summit-mountain-challenge/swan-river-rampage
+- summary: Colorado Trail Race
+  begin: 2027-08-01
+  location: Durango, CO to Denver, CO
+  description: Self-supported Colorado Trail Race. Group start time and final route
+    are under review following flood damage at Junction Creek; check the organiser's
+    2027 page for updates.
+  urls:
+  - https://unofficialcoloradotrailrace.com/2027-ctr/
+  - https://unofficialcoloradotrailrace.com/ctr-rules/
 - summary: Aspen Attack
   begin: 2027-07-21
   location: Boreas Pass Trailhead, Breckenridge, CO (finish at Stephen C. West Ice Arena)
@@ -250,6 +259,16 @@ events:
   series: Colorado Endurance Series
   urls:
   - https://coloradoes.wordpress.com/swes-event-list/colorado-trail-classic/
+- summary: Gunny Loopy Loop
+  begin: 2026-09-05
+  location: IOOF Park, Gunnison, CO
+  description: Self-supported MTB ride starting at 4AM. Shortie is 157 miles with
+    23,000ft of climbing; Biggie is 228 miles with 34,000ft. Both loops include
+    rough trails and hike-a-bike.
+  urls:
+  - https://jwookieone.com/2026-gunny-loopy-loop/
+  - https://www.plotaroute.com/route/3124103
+  - https://www.plotaroute.com/route/3124098
 - summary: 'DATE TBD: Dusty Roadrunner Gravel Series Round'
   begin: 2026-08-29
   attending: false
@@ -325,7 +344,7 @@ events:
   location: Denver, CO to Durango, CO
   urls:
   - https://bikepacking.com/event/2026-colorado-trail-race-ctr/
-  - https://jwookieone.com/colorado-trail-race/the-colorado-trail/
+  - https://unofficialcoloradotrailrace.com/
 - summary: Dark Divide 300
   begin: 2026-07-30
   attending: false
