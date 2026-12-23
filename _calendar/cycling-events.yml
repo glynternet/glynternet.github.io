@@ -17,6 +17,8 @@ series:
     url: https://www.breckenridgerecreation.com/races/summit-mountain-challenge
   Texas Showdown Series:
     url: https://texasshowdownseries.com/
+  WTRL ZRL Round 3:
+    url: https://www.wtrl.racing/zrl/schedule/2026/r3/
 
 events:
 
@@ -146,12 +148,38 @@ events:
   location: Frisco Nordic Center
   urls:
   - https://www.townoffrisco.com/event/nordic-center-events/frisco-freeze-winter-bike-race/
+- summary: Race 6 - Points Race
+  begin: 2027-02-16
+  location: Coast Crusher, Watopia (Zwift)
+  description: 42.7 km (26.5 mi) with 211.2 m of elevation gain.
+  series: WTRL ZRL Round 3
+- summary: Race 5 - Scratch Race
+  begin: 2027-02-09
+  location: It's really Sgurry, Scotland (Zwift)
+  description: 31.7 km (19.7 mi) with 381.0 m of elevation gain.
+  series: WTRL ZRL Round 3
 - summary: Tennessee Pass Night Jam
   begin: 2027-02-06
   location: Tennessee Pass, CO (meeting details coming soon)
   description: Starts at 6:15 PM Mountain Time. Brought to you by Tennessee Pass
     Nordic Center & Cookhouse.
   series: Leadville Winter Series
+- summary: Race 4 - Race of Truth
+  begin: 2027-02-02
+  location: Bologna Time Trial, Bologna (Zwift)
+  description: 16.0 km custom race distance. Each full lap is 8.1 km (5.0 mi) with
+    236.4 m of elevation gain.
+  series: WTRL ZRL Round 3
+- summary: Race 3 - Points Race
+  begin: 2027-01-26
+  location: Sacré Trois!, Paris (Zwift)
+  description: 27.4 km (17.0 mi) with 227.7 m of elevation gain.
+  series: WTRL ZRL Round 3
+- summary: Race 2 - Scratch Race
+  begin: 2027-01-19
+  location: Chasing the Sun, Makuri (Zwift)
+  description: 35.1 km (21.8 mi) with 315.4 m of elevation gain.
+  series: WTRL ZRL Round 3
 - summary: Colorado Cup
   begin: 2027-01-16
   location: Leadville, CO (start location to be announced)
@@ -164,6 +192,11 @@ events:
     then fat bike 2.8 miles back to Alma. Solo or relay, conditions permitting.
   urls:
   - https://www.almafoundation.com/race-in-the-clouds/
+- summary: Race 1 - Team Time Trial
+  begin: 2027-01-12
+  location: California Roll, Watopia (Zwift)
+  description: 33.9 km (21.1 mi) with 139.1 m of elevation gain.
+  series: WTRL ZRL Round 3
 
 
 ### 2026
