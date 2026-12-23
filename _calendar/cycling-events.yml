@@ -186,6 +186,7 @@ events:
   description: Starts at 10:00 AM Mountain Time. Brought to you by Community Threads.
   series: Leadville Winter Series
 - summary: ALMAGeddon Winter Triathlon
+  attending: false
   begin: 2027-01-16
   location: Alma, CO
   description: Fat bike 2.8 miles up Buckskin Road, Nordic ski 3 miles, run 3 miles,
