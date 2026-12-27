@@ -60,8 +60,20 @@ jobs:
       - name: Verify published calendar
         run: python3 _calendar/verify_published_calendar.py _site
 
+      # The public key directory must survive both Jekyll and the Pages archive.
+      - name: Verify Web Bot Auth directory
+        run: |
+          cmp .well-known/http-message-signatures-directory _site/.well-known/http-message-signatures-directory
+          find _site -name '.*' ! -path '_site/.well-known' -print > "$RUNNER_TEMP/unexpected-hidden"
+          if test -s "$RUNNER_TEMP/unexpected-hidden"; then
+            cat "$RUNNER_TEMP/unexpected-hidden"
+            exit 1
+          fi
+
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v5
+        with:
+          include-hidden-files: true
 
   deploy:
     # Pull request runs build only, to validate; publishing stays limited to develop

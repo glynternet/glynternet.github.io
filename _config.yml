@@ -13,7 +13,7 @@ url: "https://www.glyn.io" # the base hostname & protocol for your site
 
 # Build settings
 incremental: true
-include: [_pages]
+include: [_pages, .well-known]
 exclude:
     - elm/
     - wasm/
