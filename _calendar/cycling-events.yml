@@ -13,6 +13,8 @@ series:
     url: https://www.cloudcitywheelers.com/the-winter-bike-series
   New Mexico Endurance Series:
     url: https://nm-es.weebly.com/rides.html
+  SoCal Bikepacking:
+    url: https://socalbikepacking.com/
   Summit Mountain Challenge:
     url: https://www.breckenridgerecreation.com/races/summit-mountain-challenge
   Texas Showdown Series:
@@ -132,6 +134,26 @@ events:
   location: East 7th Street & Ash Street, Leadville, CO
   description: Starts at 9:00 AM Mountain Time. Brought to you by LEADVELO BICICASA.
   series: Leadville Winter Series
+- summary: Stagecoach 400 Grand Depart
+  begin: 2027-04-02
+  location: Idyllwild, CA
+  description: Self-supported bikepacking group start through the mountains, desert
+    and Pacific coast of Southern California.
+  series: SoCal Bikepacking
+  urls:
+  - https://socalbikepacking.com/2026/11/22/2027-stagecoach-400-and-sideshow-dates/
+  - https://socalbikepacking.com/stagecoach-400/stagecoach-400-registration/
+  - https://socalbikepacking.com/stagecoach-400/
+- summary: Stagecoach 400 Sideshow
+  begin: 2027-03-26
+  location: Idyllwild, CA
+  description: Self-organised clockwise group start on the Stagecoach 400 route,
+    one week before the Grand Depart.
+  series: SoCal Bikepacking
+  urls:
+  - https://socalbikepacking.com/2026/11/22/2027-stagecoach-400-and-sideshow-dates/
+  - https://socalbikepacking.com/stagecoach-400/stagecoach-400-registration/
+  - https://socalbikepacking.com/stagecoach-400/
 - summary: Fatty Patty 50K
   begin: 2027-03-20
   location: Colorado Mountain College, Leadville, CO
