@@ -192,6 +192,16 @@ events:
   description: 16.0 km custom race distance. Each full lap is 8.1 km (5.0 mi) with
     236.4 m of elevation gain.
   series: WTRL ZRL Round 3
+- summary: Cottonwood Crusher
+  begin: 2027-01-30
+  location: Denny Creek / Mt Yale Trailhead, Buena Vista, CO
+  description: Starts at 8:00 AM Mountain Time. Self-supported winter fat bike ride
+    over Cottonwood Pass. The full route is 45 miles, subject to conditions.
+    If postponed, the ride will start at 8:00 AM Mountain Time on 20 February 2027.
+  series: Colorado Endurance Series
+  urls:
+  - https://coloradoes.wordpress.com/swes-event-list/cottonwood-crusher/
+  - https://ridewithgps.com/routes/34998161
 - summary: Race 3 - Points Race
   begin: 2027-01-26
   location: Sacré Trois!, Paris (Zwift)
