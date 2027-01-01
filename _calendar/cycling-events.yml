@@ -137,22 +137,36 @@ events:
 - summary: Stagecoach 400 Grand Depart
   begin: 2027-04-02
   location: Idyllwild, CA
-  description: Self-supported bikepacking group start through the mountains, desert
-    and Pacific coast of Southern California.
+  description: Starts at 8:00 AM Pacific Time. Self-supported bikepacking loop through
+    Southern California's mountains, desert and Pacific coast. Most riders go
+    counterclockwise, with limited clockwise places in 2027. Eventbrite lists
+    2–7 April at 54265 Village Center Dr. Registration was full on 1 January,
+    with a waitlist. To confirm a place, donate at least $30 to a listed advocacy
+    group and email the organiser the receipt within 24 hours of registering.
+    Individual time trials (ITTs) follow the same loop from Idyllwild outside
+    the group starts and require both an email to the organiser and the Grand
+    Depart waitlist form.
   series: SoCal Bikepacking
   urls:
-  - https://socalbikepacking.com/2026/11/22/2027-stagecoach-400-and-sideshow-dates/
   - https://socalbikepacking.com/stagecoach-400/stagecoach-400-registration/
+  - https://forms.gle/2YBFNnwUbZ9utdBZ7
+  - https://www.eventbrite.com/e/2027-stagecoach-400-tickets-2008089048400?aff=oddtdtcreator
+  - https://socalbikepacking.com/2027/01/01/2027-sc400-sideshow-registration/
+  - https://socalbikepacking.com/2026/11/22/2027-stagecoach-400-and-sideshow-dates/
   - https://socalbikepacking.com/stagecoach-400/
 - summary: Stagecoach 400 Sideshow
   begin: 2027-03-26
   location: Idyllwild, CA
-  description: Self-organised clockwise group start on the Stagecoach 400 route,
-    one week before the Grand Depart.
+  description: Starts at 8:00 AM Pacific Time, one week before the Grand Depart.
+    Self-organised, self-supported clockwise ride on a variation of the classic
+    Stagecoach 400 loop. No registration required. Use the interest form to
+    receive the GPX, pre-ride meetup details and optional Trackleaders signup
+    information by email in February or March.
   series: SoCal Bikepacking
   urls:
-  - https://socalbikepacking.com/2026/11/22/2027-stagecoach-400-and-sideshow-dates/
   - https://socalbikepacking.com/stagecoach-400/stagecoach-400-registration/
+  - https://forms.gle/Y5YXTq2Z8GiSWSJx5
+  - https://socalbikepacking.com/2026/11/22/2027-stagecoach-400-and-sideshow-dates/
   - https://socalbikepacking.com/stagecoach-400/
 - summary: Fatty Patty 50K
   begin: 2027-03-20
